@@ -1,0 +1,6 @@
+.env
+chroma_db_character/
+chroma_db_semantic/
+venv/
+__pycache__/
+*.ipynb

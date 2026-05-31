@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+langchain-experimental
+openai
+chromadb
+streamlit
+pypdf
+python-dotenv
