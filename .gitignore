@@ -1,6 +1,21 @@
+# API Keys — never commit!
 .env
+
+# Vector stores — rebuilt automatically
 chroma_db_character/
 chroma_db_semantic/
+bajaj_vector_store/
+bajaj_semantic_vector_store/
+
+# Old PDF — not needed
+bajaj_finance_policy_prose_v1.pdf
+
+# Old app file — renamed to app.py
+chatbot_app.py
+
+# Python environment — too large
 venv/
 __pycache__/
+
+# Notebooks — may contain secrets
 *.ipynb
